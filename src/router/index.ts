@@ -32,6 +32,11 @@ const router = createRouter({
       name: 'anotacao',
       component: () => import('../views/AnotacaoView.vue'),
     },
+    {
+      path: '/registro',
+      name: 'registro',
+      component: () => import('../views/ItemView.vue'),
+    },
   ],
 })
 
